@@ -16,4 +16,4 @@ Writes `entry.png` (1024x1024) to `/output` (or `MAKEFUN_OUTPUT_DIR` if set). Re
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=PLACEHOLDER&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=spy26&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
